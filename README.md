@@ -2,7 +2,7 @@
 
 A minimal [OpenClaw](https://openclaw.ai) agent that texts you on iMessage. No Mac required.
 
-Fork this, drop in a [Claw Messenger](https://clawmessenger.com) API key, run `openclaw start`, and your agent is texting from a dedicated iMessage number in 10 minutes.
+Fork this, drop in a [Claw Messenger](https://clawmessenger.com) API key, run `openclaw start`, and your agent is texting over iMessage.
 
 ## What this gives you
 
@@ -15,7 +15,7 @@ Fork this, drop in a [Claw Messenger](https://clawmessenger.com) API key, run `o
 
 ```bash
 # 1. Clone
-git clone https://github.com/emotion-machine-org/openclaw-imessage-starter
+git clone https://github.com/tin-computer/openclaw-imessage-starter
 cd openclaw-imessage-starter
 
 # 2. Install OpenClaw and the Claw Messenger plugin
@@ -34,12 +34,12 @@ Send your agent a text from your registered phone. It replies.
 
 ## Get a Claw Messenger API key
 
-1. Sign up at [clawmessenger.com](https://clawmessenger.com) (7-day free trial, no card required)
+1. Sign up at [clawmessenger.com](https://clawmessenger.com) (7-day trial, card required)
 2. From the dashboard, copy your API key (`cm_live_...`)
 3. Register the phone number(s) that should be able to message your agent
 4. Paste the key into `.env`
 
-Pricing starts at $5/mo for 250 messages. Agencies building multi-tenant products can use the [agency tier](https://clawmessenger.com/agency) at $3/mo per active sub-tenant.
+Plans start at $5 a month for 250 messages and 1 registered number. All plans and limits are on [clawmessenger.com/plans-and-limits](https://www.clawmessenger.com/plans-and-limits). Agencies that serve several clients can use the [agency tier](https://www.clawmessenger.com/agency).
 
 ## Configuration
 
@@ -60,7 +60,7 @@ The full config lives in [`openclaw.json`](./openclaw.json). The relevant part:
 }
 ```
 
-- `preferredService`: `iMessage` for blue bubble, `RCS` for Android-priority, `SMS` for guaranteed delivery
+- `preferredService`: `iMessage` for blue bubble, `RCS` for Android-priority, `SMS` for plain text messages
 - `dmPolicy`: `allowlist` (only the numbers you list can text your agent) is the safest default
 - `allowFrom`: phone numbers in E.164 (e.g., `+15555551234`) that are allowed to message your agent
 
@@ -68,7 +68,7 @@ For DM security policies, group chat handling, and tapback configuration see the
 
 ## Want Android-first?
 
-If your users live on Android, fork [openclaw-android-text-starter](https://github.com/emotion-machine-org/openclaw-android-text-starter) instead. Same shape, `preferredService: "RCS"`, automatic SMS fallback.
+If your users live on Android, fork [openclaw-android-text-starter](https://github.com/tin-computer/openclaw-android-text-starter) instead. Same shape, `preferredService: "RCS"`, automatic SMS fallback.
 
 ## License
 
@@ -76,5 +76,5 @@ MIT. Fork freely.
 
 ## Issues + questions
 
-- Bugs: [github.com/emotion-machine-org/openclaw-imessage-starter/issues](https://github.com/emotion-machine-org/openclaw-imessage-starter/issues)
+- Bugs: [github.com/tin-computer/openclaw-imessage-starter/issues](https://github.com/tin-computer/openclaw-imessage-starter/issues)
 - Other: hello@emotionmachine.ai
