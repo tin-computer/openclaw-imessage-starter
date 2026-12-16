@@ -20,7 +20,7 @@ cd openclaw-imessage-starter
 
 # 2. Install OpenClaw and the Claw Messenger plugin
 npm install -g openclaw
-openclaw plugins install @emotion-machine/claw-messenger
+openclaw plugins install npm:@emotion-machine/claw-messenger
 
 # 3. Configure
 cp .env.example .env
